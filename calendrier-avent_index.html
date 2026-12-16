@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notre calendrier de l'Avent ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+</head>
+<body>
+
+<header>
+  <div class="subtitle">Un mois rempli de magie</div>
+  <div class="decoration">✦ ❄ ✦</div>
+  <h1>Notre calendrier de l'Avent</h1>
+  <p class="intro">
+    25 petites surprises pour rendre ton mois de décembre
+    encore plus magique. Une case par jour, un petit peu
+    d'amour chaque matin. ❤️
+  </p>
+  <div class="decoration">🎄 ✨ 🎄</div>
+  <div id="countdown"></div>
+</header>
+
+<main>
+  <div class="calendar" id="calendar"></div>
+</main>
+
+<div class="greeting">Avec tout mon amour ❤️</div>
+<footer>
+  Joyeux mois de décembre, mon cœur !<br>
+  Fait avec amour, spécialement pour toi.
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-content" id="modal-content">
+    <h2 id="modal-title"></h2>
+    <div id="modal-body"></div>
+    <button class="close" onclick="closeModal()">Refermer ❤️</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
