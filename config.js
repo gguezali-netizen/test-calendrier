@@ -174,16 +174,16 @@ window.CALENDRIER_CONFIG = {
   ========================================================================== */
   case16_dixRaisons: {
     raisons: [
-      "[Ton sourire, parce qu’il suffit de le voir pour que le mien apparaisse aussi.]", // Raison 1
-      "[Ta façon de me faire rire. Même avec les choses les plus simples, tu arrives à me faire sourire.]", // Raison 2
-      "[Ta personnalité. Pour la personne que tu es, avec tes qualités, tes défauts et toutes ces petites choses qui te rendent unique.]", // Raison 3
-      "[Ta voix, parce que j’aime l’entendre, particulièrement lorsque tu me racontes ta journée.]", // Raison 4
-      "[Ta présence, parce que même à distance, tu arrives à avoir une place importante dans mon quotidien.]", // Raison 5
-      "[Nos conversations, parce que j’aime pouvoir parler de tout et de rien avec toi, sans voir le temps passer.]", // Raison 6
-      "[Ta tendresse. Pour toutes ces petites attentions et ces moments où tu me montres que tu tiens à moi.]", // Raison 7
-      "[La complicité que nous partageons. Pour nos délires, nos blagues et toutes ces petites choses que nous seuls pouvons comprendre.]", // Raison 8
-      "[La personne que je suis à tes côtés, parce qu’avec toi, je peux être moi-même et partager aussi bien mes joies que mes petits tracas.]", // Raison 9
-      "[Notre histoire, parce que j’aime ce que nous construisons ensemble et que j’ai envie de continuer à créer plein de souvenirs avec toi.]"  // Raison 10
+      "Ton sourire, parce qu’il suffit de le voir pour que le mien apparaisse aussi.", // Raison 1
+      "Ta façon de me faire rire. Même avec les choses les plus simples, tu arrives à me faire sourire.", // Raison 2
+      "Ta personnalité. Pour la personne que tu es, avec tes qualités, tes défauts et toutes ces petites choses qui te rendent unique.", // Raison 3
+      "Ta voix, parce que j’aime l’entendre, particulièrement lorsque tu me racontes ta journée.", // Raison 4
+      "Ta présence, parce que même à distance, tu arrives à avoir une place importante dans mon quotidien.", // Raison 5
+      "Nos conversations, parce que j’aime pouvoir parler de tout et de rien avec toi, sans voir le temps passer.", // Raison 6
+      "Ta tendresse. Pour toutes ces petites attentions et ces moments où tu me montres que tu tiens à moi.", // Raison 7
+      "La complicité que nous partageons. Pour nos délires, nos blagues et toutes ces petites choses que nous seuls pouvons comprendre.", // Raison 8
+      "La personne que je suis à tes côtés, parce qu’avec toi, je peux être moi-même et partager aussi bien mes joies que mes petits tracas.", // Raison 9
+      "Notre histoire, parce que j’aime ce que nous construisons ensemble et que j’ai envie de continuer à créer plein de souvenirs avec toi."  // Raison 10
     ],
     messageFinal:
       "Dix petites raisons parmi des milliers d'autres… Et même si je pouvais en trouver encore beaucoup, je voulais simplement te rappeler à quel point tu comptes pour moi. Je t'aime. ❤️"
